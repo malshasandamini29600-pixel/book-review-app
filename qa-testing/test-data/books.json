@@ -1,0 +1,6 @@
+{
+  "existing": { "id": 1 },
+  "unknown": { "id": 999999 },
+  "new": { "title": "QA Test Book", "author": "Test Author", "rating": 4.2 },
+  "invalid": { "missingTitle": { "author": "Test Author", "rating": 4 }, "zeroRating": { "title": "Zero", "author": "Test", "rating": 0 } }
+}

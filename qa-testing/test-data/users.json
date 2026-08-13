@@ -1,0 +1,6 @@
+{
+  "valid": { "name": "QA Reader", "email": "qa.reader@example.test", "password": "QaPassw0rd!" },
+  "secondUser": { "name": "QA Second", "email": "qa.second@example.test", "password": "QaPassw0rd!" },
+  "duplicate": { "name": "Duplicate", "email": "QA.READER@EXAMPLE.TEST", "password": "QaPassw0rd!" },
+  "invalid": { "missingName": { "email": "missing.name@example.test", "password": "QaPassw0rd!" }, "shortPassword": { "name": "Short", "email": "short@example.test", "password": "1234567" }, "sqlShape": { "name": "' OR '1'='1", "email": "safe.sql@example.test", "password": "QaPassw0rd!" } }
+}

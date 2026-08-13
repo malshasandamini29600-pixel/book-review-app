@@ -1,0 +1,7 @@
+{
+  "name": "leaf-letter-qa-automation",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": { "test": "playwright test", "test:api": "mocha --timeout 20000 mocha/**/*.spec.cjs" },
+  "devDependencies": { "@playwright/test": "^1.55.0", "chai": "^5.2.0", "mocha": "^11.7.2", "supertest": "^7.1.1" }
+}

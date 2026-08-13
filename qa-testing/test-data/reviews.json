@@ -1,0 +1,6 @@
+{
+  "valid": { "comment": "A concise synthetic review used only in QA.", "rating": 5 },
+  "updated": { "comment": "Updated synthetic QA review.", "rating": 4 },
+  "invalid": { "blank": { "comment": "   ", "rating": 3 }, "low": { "comment": "Too low", "rating": 0 }, "high": { "comment": "Too high", "rating": 6 }, "xssShape": { "comment": "<script>window.qaProbe=1</script>", "rating": 3 } },
+  "boundary": { "maxCommentLength": 1500, "overMaxCommentLength": 1501 }
+}
